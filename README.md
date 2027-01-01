@@ -154,7 +154,8 @@ docs/                  説明資料(PDF)
 3. C. Chi et al. Diffusion Policy: Visuomotor Policy Learning via Action Diffusion. RSS 2023. https://arxiv.org/abs/2303.04137
 4. J. Song et al. Denoising Diffusion Implicit Models (DDIM). ICLR 2021. https://arxiv.org/abs/2010.02502
 5. TheRobotStudio. SO-ARM100 / SO-101. https://github.com/TheRobotStudio/SO-ARM100
-6. Physical AI 講座 2026 応用編1 第3回・第7回 講義資料
+6. Hugging Face. "SO-101." LeRobot ドキュメント. https://huggingface.co/docs/lerobot/so101
+7. Physical AI 講座 2026 応用編1 第3回・第7回 講義資料
 
 ## 開発について
 
