@@ -1,0 +1,170 @@
+{
+ "note": "応用編2 submission movie (v6). Top camera only. Every clip <= 2x real time; the on-screen speed is relative to real time (ratio = stored/real time: 0.775 for CHUNK 16 runs, 0.873 for CHUNK 32 runs, 0.735 for the air-handover runs). The 3-sponge air clip is rollout_air3_ft_20270101_060204 ep3, the only fully autonomous 3/3.",
+ "crop_left": 0,
+ "scenes": [
+  {
+   "type": "card",
+   "duration": 4,
+   "title": "2本の腕で、受け渡して片付ける\n台に置いて渡す・空中で渡す",
+   "text": "模倣学習(LeRobot / Diffusion Policy) ・ ID:Y-ORIHARA"
+  },
+  {
+   "type": "compare",
+   "speed": 2.0,
+   "caption": "2つの取り組み(どちらも自律動作)",
+   "left": {
+    "label": "① 台に置いて受け渡す",
+    "file": "dataset:rollout_dp49b_20261206_192530",
+    "episode": 0,
+    "start": 9,
+    "end": 29,
+    "ratio": 0.775
+   },
+   "right": {
+    "label": "② 空中で受け渡す",
+    "file": "dataset:rollout_air_ft_20261231_164132",
+    "episode": 0,
+    "start": 5,
+    "end": 22,
+    "ratio": 0.735
+   }
+  },
+  {
+   "type": "image",
+   "duration": 6,
+   "file": "assets/bi_layout.png",
+   "caption": "左腕は自分のエリアからマスへ、右腕はマスから箱へ。腕は自分の受け持ちだけで動く"
+  },
+  {
+   "type": "card",
+   "duration": 7,
+   "title": "仕組み",
+   "text": "① 人が2本のリーダーアームを両手で操作し、お手本を録画(48〜79回)\n② Diffusion Policy が「カメラ3台の映像 + 関節角 → 両腕12関節の動き」を学習\n③ ロボットが、カメラを見ながら自分で動く"
+  },
+  {
+   "type": "clip",
+   "file": "dataset:bi_relay_49_trim",
+   "episode": 0,
+   "start": 0,
+   "end": 20,
+   "speed": 2.0,
+   "ratio": 1.0,
+   "caption": "お手本の録画:人が両手で2本のリーダーアームを操作"
+  },
+  {
+   "type": "card",
+   "duration": 4,
+   "title": "取り組み① 台(マス)に置いて受け渡す",
+   "text": "ACT:5回中3回 → Diffusion Policy:10回中9回"
+  },
+  {
+   "type": "clip",
+   "file": "dataset:rollout_dp49b_20261206_192530",
+   "episode": 0,
+   "start": 0,
+   "end": 33,
+   "speed": 2.0,
+   "ratio": 0.775,
+   "caption": "Diffusion Policy:左腕がマスに置き、右腕が拾って箱へ"
+  },
+  {
+   "type": "card",
+   "duration": 4,
+   "title": "3個の流れ作業",
+   "text": "人が1個ずつ送り込み、2本の腕が流れ作業で片付ける"
+  },
+  {
+   "type": "clip",
+   "file": "dataset:rollout_feed2_20261207_224203",
+   "episode": 2,
+   "start": 0,
+   "end": 36,
+   "speed": 2.0,
+   "ratio": 0.873,
+   "caption": "右腕が箱へ運ぶ間に、左腕が次のスポンジを取りに行く(3個とも箱へ:10回中6回)"
+  },
+  {
+   "type": "card",
+   "duration": 5,
+   "title": "取り組み② さらに難しく:空中での受け渡し",
+   "text": "左腕がスポンジを持ち上げて差し出し、右腕が空中でつかんで箱へ\nお手本48回で追加学習 → 10回中10回成功"
+  },
+  {
+   "type": "clip",
+   "file": "dataset:rollout_air_ft_20261231_164132",
+   "episode": 0,
+   "start": 0,
+   "end": 8.5,
+   "speed": 2.0,
+   "ratio": 0.735,
+   "caption": "空中での受け渡し(自律動作):左腕がつかんで持ち上げ、差し出す",
+   "caption_top": true
+  },
+  {
+   "type": "clip",
+   "file": "dataset:rollout_air_ft_20261231_164132",
+   "episode": 0,
+   "start": 8.5,
+   "end": 13.5,
+   "speed": 1.0,
+   "ratio": 0.735,
+   "caption": "受け渡しの瞬間(等倍):右腕がつかんでから、左腕が手を離す",
+   "caption_top": true
+  },
+  {
+   "type": "clip",
+   "file": "dataset:rollout_air_ft_20261231_164132",
+   "episode": 0,
+   "start": 13.5,
+   "end": 22.0,
+   "speed": 2.0,
+   "ratio": 0.735,
+   "caption": "右腕がそのまま箱へ入れる",
+   "caption_top": true
+  },
+  {
+   "type": "compare",
+   "speed": 2.0,
+   "caption": "ほかの回も成功(10回中10回)",
+   "left": {
+    "file": "dataset:rollout_air_ft_20261231_164132",
+    "ratio": 0.735,
+    "label": "2回目",
+    "episode": 1,
+    "start": 0,
+    "end": 21.3
+   },
+   "right": {
+    "file": "dataset:rollout_air_ft_20261231_164132",
+    "ratio": 0.735,
+    "label": "6回目",
+    "episode": 5,
+    "start": 0,
+    "end": 21.3
+   }
+  },
+  {
+   "type": "card",
+   "duration": 4,
+   "title": "挑戦:3個を順番に空中で受け渡す",
+   "text": "1個と3個のお手本を合わせて学習\n3個とも自律で箱へ:10回中1回(1回あたり平均0.7個)"
+  },
+  {
+   "type": "clip",
+   "file": "dataset:rollout_air3_ft_20270101_060204",
+   "episode": 3,
+   "start": 2.0,
+   "end": 63.5,
+   "speed": 2.0,
+   "ratio": 0.735,
+   "caption_top": true,
+   "caption": "3個とも自律で箱に入った回(人の手は使っていない)。2個目はつかみ直して受け渡す"
+  },
+  {
+   "type": "card",
+   "duration": 5,
+   "title": "2本の腕で、空中で受け渡す",
+   "text": "台を使うリレー 10回中9回 → 空中での受け渡し 10回中10回\n3個を順番に空中で:2個目で「すき間」を狙う癖が残り、まだ課題\nPhysical AI 応用編2 最終課題 ・ ID:Y-ORIHARA"
+  }
+ ]
+}

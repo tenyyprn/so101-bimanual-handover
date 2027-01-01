@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+outputs/
+logs/
+review/
+video/*.mp4
+.env
+analysis/*.json
+analysis/*.npz
